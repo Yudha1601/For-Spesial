@@ -4,7 +4,7 @@
 ================================= */
 
 // Ganti dengan nomor WhatsApp kamu
-const NOMOR_WA = "6282112577400":
+const NOMOR_WA = "6282112577400";
 
 /* =================================
    AMBIL ELEMEN HTML
